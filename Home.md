@@ -1,6 +1,8 @@
 ### 1. create a new empty MySQL database
 
-### 2. open `php/admin/helper/settings.php` an fill in your settings
+### 2. copy `php/admin/helper/settings-template.php` and rename it to `settings.php`
+
+### 3. open `php/admin/helper/settings.php` an fill in your settings
 - line 2: insert your database name
 - line 3: insert your database username
 - line 4: insert your database password
